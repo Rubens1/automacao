@@ -1,0 +1,6 @@
+Flask
+Flask-SQLAlchemy
+requests
+python-dotenv
+pytest
+APScheduler>=3.10,<4
