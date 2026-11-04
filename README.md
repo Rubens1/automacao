@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Painel de clientes e simulação de campanhas
 
 Aplicação web local em Flask para extrair dados de clientes e carrinhos da
@@ -228,3 +229,6 @@ tests/            Testes automatizados
 run.py            Inicialização da aplicação
 requirements.txt  Dependências Python
 ```
+=======
+# automacao
+>>>>>>> 159cd31f7dea6b35f6d2b4107d0c211f0c3a0957
