@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Painel de clientes e simulação de campanhas
 
 Aplicação web local em Flask para extrair dados de clientes e carrinhos da
